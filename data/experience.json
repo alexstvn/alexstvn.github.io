@@ -1,5 +1,22 @@
 [
   {
+    "id": "AlgorithmsTeachingAssistantFall2026",
+    "company": "Northeastern University",
+    "roleTitle": "Teaching Assistant, Algorithms (CS5800)",
+    "startDate": "Sep 2026",
+    "endDate": "Present",
+    "briefDescription": "Supported a graduate-level Algorithms course through office hours and grading under <b>Professor Virgil Pavlu</b>.",
+    "responsibilities": [
+      "Led weekly office hours to support students with algorithmic concepts and problem sets",
+      "Graded assignments and exams for a graduate-level Algorithms course",
+      "Oversaw assignment demonstration sessions to ensure students understood the requirements and expectations for each assignment"
+    ],
+    "techSkills": [
+      "Algorithms",
+      "Technical Communication"
+    ]
+  },
+  {
     "id": "AccentureTechArchitectureAnalyst2026",
     "company": "Accenture",
     "roleTitle": "Technology Architecture Analyst",
@@ -7,7 +24,7 @@
     "endDate": "Aug 2026",
     "briefDescription": "Supported AI initiatives and modernization efforts for a New York Life Insurance engagement.",
     "responsibilities": [
-      "Developed an LLM-powered ServiceNow integration that matched incoming user inquiries to the 5-10 most relevant previously resolved tickets, replacing manual keyword search across the full ticket history",
+      "Developed an LLM-powered (Ollama) and BM25-based search application that matched incoming user inquiries to the 5-10 most relevant previously resolved tickets, replacing manual keyword search across the full ticket history",
       "Practiced submitting life insurance applications through the Accenture Life Insurance Platform (ALIP) to build platform and domain familiarity",
       "Reformatted leadership and technical presentation decks for the Annuities Modernization workstream to align with client branding and improve clarity for stakeholder audiences",
       "Contributed to process maps documenting Annuities Modernization workflows"
@@ -26,7 +43,7 @@
     "roleTitle": "Teaching Assistant, Algorithms (CS5800)",
     "startDate": "Jan 2026",
     "endDate": "April 2026",
-    "briefDescription": "Supported a graduate-level Algorithms course through office hours and grading.",
+    "briefDescription": "Supported a graduate-level Algorithms course through office hours and grading under <b>Professor Iraklis Tsekourakis</b>.",
     "responsibilities": [
       "Led weekly office hours to support students with algorithmic concepts and problem sets",
       "Graded assignments and exams for a graduate-level Algorithms course",
