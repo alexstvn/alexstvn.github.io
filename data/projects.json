@@ -1,5 +1,22 @@
 [
   {
+    "id": "PianoIRDec2026",
+    "title": "PianoIR: Semantic Search for Piano Sheet Music",
+    "shortDescription": "Information retrieval system for piano sheet music that uses semantic search to find relevant scores.",
+    "longDescription": "PianoIR is an information retrieval project (for my information retrieval class) designed to help musicians find relevant piano sheet music based on semantic search. Users can input a query, and the system retrieves scores that match the intent of the query rather than just keyword matches. This project was built using Python and leverages different sources of information to understand the context of user queries and provide accurate results.",
+    "githubLink": "https://github.com/alexstvn/pianoir",
+    "techStack": [
+      "Python",
+      "HTML/CSS/JS"
+    ],
+    "month": "December",
+    "year": 2026,
+    "previewImage": "assets/img/projects/pianoir.png",
+    "logo": "assets/img/projects/pianoir.png",
+    "field": "Research",
+    "motivation": "Built for pianists seeking a more intuitive way to search for sheet music."
+  },
+  {
     "id": "PracticeMapMar2026",
     "title": "PracticeMap: Music Practice Tracker App",
     "shortDescription": "An Android app for sheet-music-based practice tracking that uses color grading to show practice frequency.",
