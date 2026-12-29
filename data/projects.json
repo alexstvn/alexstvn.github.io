@@ -13,8 +13,27 @@
     "year": 2026,
     "previewImage": "assets/img/projects/pianoir.png",
     "logo": "assets/img/projects/pianoir.png",
-    "field": "Research",
+    "field": "Information Retrieval",
     "motivation": "Built for pianists seeking a more intuitive way to search for sheet music."
+  },
+  {
+    "id": "TicketResolutionAug2026",
+    "title": "TicketResolution: Automated Ticket Resolution System",
+    "shortDescription": "A system for automatically resolving common support tickets based on their content.",
+    "longDescription": "Ticket Search is an automated ticket resolution system designed to handle common support requests efficiently. Rather than using exact keyword matching, it provides the option to match relevancy using BM25 ranking algorithm or using Ollama to interpret the tickets using machine learning.",
+    "githubLink": "https://github.com/alexstvn/ticket-search-app",
+    "techStack": [
+      "Python",
+      "HTML/CSS/JS",
+      "BM25",
+      "Ollama"
+    ],
+    "month": "August",
+    "year": 2026,
+    "previewImage": "assets/img/projects/ticketresolution.png",
+    "logo": "assets/img/projects/ticketresolution.png",
+    "field": "Information Retrieval",
+    "motivation": "Built for internship to reduce manual search over collected tickets."
   },
   {
     "id": "PracticeMapMar2026",
