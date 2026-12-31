@@ -407,6 +407,11 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; }
 }
 .timeline-item h3 { font-size: 1.1rem; font-style: italic; }
 .timeline-item .meta { font-family: var(--font-mono); font-size: 0.75rem; color: var(--oxblood); margin: 4px 0 8px; }
+/* muted, darkened company brand colors for the company · dates line */
+.timeline-item .meta--accenture    { color: #4b2a6b; } /* dark purple */
+.timeline-item .meta--northeastern { color: #7a1f24; } /* dark red */
+.timeline-item .meta--brandeis     { color: #1f3a5f; } /* dark blue */
+.timeline-item .meta--ups          { color: #5a3e2b; } /* brown */
 .timeline-item ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: 0.92rem; }
 
 /* ---- collapsible responsibilities (Notion-style disclosure) ---- */

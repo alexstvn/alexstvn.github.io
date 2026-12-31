@@ -104,13 +104,23 @@ function openInterestDetail(interest) {
 // ============================================================
 // Experience + Education + Skills
 // ============================================================
+// Maps a company name to a CSS modifier for its muted brand color (see .meta--* in style.css).
+function companyClass(company) {
+  const c = company.toLowerCase();
+  if (c.includes("accenture")) return "meta--accenture";
+  if (c.includes("northeastern")) return "meta--northeastern";
+  if (c.includes("brandeis")) return "meta--brandeis";
+  if (c.includes("ups") || c.includes("united parcel")) return "meta--ups";
+  return "";
+}
+
 function renderExperience(experience) {
   const el = document.getElementById("experience-list");
   if (!el) return;
   el.innerHTML = experience.map(exp => `
     <div class="timeline-item">
       <h3>${exp.roleTitle}</h3>
-      <div class="meta">${exp.company} · ${exp.startDate} – ${exp.endDate}</div>
+      <div class="meta ${companyClass(exp.company)}">${exp.company} · ${exp.startDate} – ${exp.endDate}</div>
       <button class="exp-toggle" aria-expanded="false">
         <span class="exp-caret" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></svg>
