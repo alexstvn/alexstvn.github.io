@@ -244,7 +244,10 @@ function openProjectDetail(id) {
     <p>${p.longDescription}</p>
     <p style="font-style:italic; color:var(--ink-soft);">${p.motivation}</p>
     <div class="modal-tags">${p.techStack.map(t => `<span class="skill-tag">${t}</span>`).join("")}</div>
-    <div class="modal-links"><a href="${p.githubLink}" target="_blank" rel="noopener">View on GitHub →</a></div>
+    <div class="modal-links project-links">
+      <a href="${p.githubLink}" target="_blank" rel="noopener">View on GitHub →</a>
+      ${p.websiteLink ? `<a href="${p.websiteLink}" target="_blank" rel="noopener">${p.websiteLabel || "Visit Website"} →</a>` : ""}
+    </div>
   `;
   modal.classList.add("open");
 }

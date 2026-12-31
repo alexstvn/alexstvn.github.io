@@ -698,6 +698,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; }
 .modal-links a {
   font-family: var(--font-mono); font-size: 0.78rem; text-decoration: underline; color: var(--oxblood);
 }
+.modal-links.project-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
 
 /* ============================================================
    CONNECT / FOOTER

@@ -5,11 +5,14 @@
     "shortDescription": "Information retrieval system for piano sheet music that uses semantic search to find relevant scores.",
     "longDescription": "PianoIR is an information retrieval project (for my information retrieval class) designed to help musicians find relevant piano sheet music based on semantic search. Users can input a query, and the system retrieves scores that match the intent of the query rather than just keyword matches. This project was built using Python and leverages different sources of information to understand the context of user queries and provide accurate results.",
     "githubLink": "https://github.com/alexstvn/pianoir",
+    "websiteLink": "https://alexstvn.github.io/pianoir/",
+    "websiteLabel": "View Demo",
     "techStack": [
       "Python",
-      "HTML/CSS/JS"
+      "HTML/CSS/JS",
+      "BM25"
     ],
-    "month": "December",
+    "month": "Dec",
     "year": 2026,
     "previewImage": "assets/img/projects/pianoir.png",
     "logo": "assets/img/projects/pianoir.png",
@@ -18,7 +21,7 @@
   },
   {
     "id": "TicketResolutionAug2026",
-    "title": "TicketResolution: Automated Ticket Resolution System",
+    "title": "Ticket Search App: Automated Ticket Resolution System",
     "shortDescription": "A system for automatically resolving common support tickets based on their content.",
     "longDescription": "Ticket Search is an automated ticket resolution system designed to handle common support requests efficiently. Rather than using exact keyword matching, it provides the option to match relevancy using BM25 ranking algorithm or using Ollama to interpret the tickets using machine learning.",
     "githubLink": "https://github.com/alexstvn/ticket-search-app",
@@ -28,7 +31,7 @@
       "BM25",
       "Ollama"
     ],
-    "month": "August",
+    "month": "Aug",
     "year": 2026,
     "previewImage": "assets/img/projects/ticketresolution.png",
     "logo": "assets/img/projects/ticketresolution.png",
